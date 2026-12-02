@@ -1,0 +1,4 @@
+*input.txt
+#input.txt files are my puzzle inputs (advent of code requests that you don't share your puzzle inputs as it would make it easier for someone to replicate what they are doing)
+internal/empty
+# this is effectivly an empty copy with the boiler plate start files for each day, functions part 1 and part 2 and basic test code
